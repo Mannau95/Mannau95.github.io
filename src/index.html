@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>projet</title>
+    <link rel="stylesheet" href="/src/css/output.css" />
+  </head>
+
+  <body
+    class="place-items-center h-screen bg-centers bg-violet-500 bg-cover bg-center content-center"
+  >
+    <main class="bg-white p-10 backdrop-blur-lg rounded-2xl">
+      <p class="text-6xl pb-10">Générateur de mot de passe</p>
+
+      <label for="#" class="text-2xl">Site web:</label>
+      <div class="">
+        <input
+          type="email"
+          name="site web"
+          id="site"
+          placeholder="ex: www.gmail.com"
+          class="w-full h-10 border-1 border-gray-300 rounded-lg p-5"
+        />
+      </div>
+      <p class="text-2xl pt-5">Longueur du mot de passe:</p>
+
+      <div>
+        <input
+          type="range"
+          name="length"
+          id="length"
+          min="4"
+          max="100"
+          value="16"
+          class="w-full"
+        />
+        <label for="length">16 caractères </label>
+      </div>
+      <p class="text-1xl pt-5 font-bold mb-4">Options:</p>
+      <div class="flex pb-5 justify-between pr-30">
+        <span>
+          <input
+            type="checkbox"
+            name="maj"
+            id="maj"
+            class="cursor-pointer w-7 h-4"
+          />
+          <label for="maj" class="font-bold">Majuscules (A-Z) </label></span
+        >
+        <span>
+          <input
+            type="checkbox"
+            name="min"
+            id="min"
+            class="cursor-pointer w-7 h-4"
+          />
+          <label for="min" class="font-bold">Miniscules(a-z)</label></span
+        >
+        <span
+          ><input
+            type="checkbox"
+            name="chiffre"
+            id="chiffre"
+            class="cursor-pointer w-7 h-4"
+          />
+          <label for="min" class="font-bold">chiffres (0-9)</label></span
+        >
+      </div>
+      <div>
+        <input
+          type="checkbox"
+          name="symboles"
+          id="symboles"
+          class="cursor-pointer w-7 h-4"
+        />
+        <label for="min" class="font-bold">symboles ($@#%)</label>
+      </div>
+      <button
+        id="generate"
+        class="bg-violet-400 font-bold mt-7 p-5 px-10 text-white rounded-2xl"
+      >
+        Générer un mot de passe
+      </button>
+      <div>
+        <meter
+          id="strength"
+          class="w-full bg-blend-color-burn"
+          min="0"
+          max="100"
+          low="30"
+          high="75"
+          optimum="100"
+        ></meter>
+        <input
+          type="text"
+          class="w-full texte-lg rounded-sm p-2 cursor-copy"
+          id="password"
+          readonly
+        />
+      </div>
+      <p class="font-bold text-3xl mb-7">Mots de passe sauvegardés</p>
+      <div class="flex justify-between">
+        <div class="bg-white-700 p-6 px-26 rounded-2xl shadow-2xl">Total</div>
+        <div class="bg-white-700 p-6 px-26 rounded-2xl shadow-2xl">Forts</div>
+        <span class="bg-white-700 p-6 px-15 rounded-2xl shadow-2xl"
+          >Longueur.moy
+        </span>
+      </div>
+    </main>
+  </body>
+</html>
